@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Studio Legale Esempio - Home</title>
+<meta name="description" content="Studio Legale Esempio, [Città]: consulenza e assistenza legale in diritto civile e del lavoro. Prestigio, precisione e protezione dei vostri interessi."/>
+<link rel="canonical" href="https://www.example.com/"/>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
+<!-- Google Fonts & Material Symbols -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="assets/tailwind.css"/>
+<!-- Dati strutturati: LegalService con i soli dati reali già pubblicati sul sito -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LegalService",
+  "name": "Studio Legale Esempio",
+  "url": "https://www.example.com/",
+  "logo": "https://www.example.com/assets/logo-header.svg",
+  "image": "https://www.example.com/assets/hero.jpg",
+  "email": "info@example.com",
+  "telephone": "+390000000000",
+  "vatID": "00000000000",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Via Esempio, 1",
+    "postalCode": "00000",
+    "addressLocality": "[Città]",
+    "addressRegion": "XX",
+    "addressCountry": "IT"
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+    "opens": "09:30",
+    "closes": "20:30"
+  },
+  "knowsAbout": ["Diritto Civile", "Diritto del Lavoro", "Diritto Penale"]
+}
+</script>
+</head>
+<body class="bg-surface text-on-surface antialiased pt-[69px]">
+<a class="skip-link" href="#main">Salta al contenuto principale</a>
+<!-- TopNavBar Shared Component -->
+<header class="bg-surface border-b border-outline-variant shadow-sm fixed top-0 w-full z-50">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-1.5">
+<a class="flex items-center" href="index.html" aria-label="Studio Legale Esempio — home"><img class="h-14 w-auto" src="assets/logo-header.svg" alt="Studio Legale Esempio" width="2262" height="464"/></a>
+<nav class="hidden md:flex gap-gutter items-center font-body-md text-body-md uppercase tracking-wider">
+<a class="text-primary font-bold border-b-2 border-primary pb-1" href="index.html">Home</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="contatti.html">Contatti</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="faq.html">FAQ</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors duration-200" href="aggiornamenti.html">Ultimi Aggiornamenti</a>
+<a class="bg-primary text-on-primary font-label-md text-label-md px-6 py-2 rounded-none ml-4 hover:bg-primary-container transition-colors" href="contatti.html">Richiedi Consulenza</a>
+</nav>
+<!-- Mobile Menu Button -->
+<button class="md:hidden text-primary" aria-label="Apri menu" aria-controls="mobile-menu" aria-expanded="false" onclick="const m=document.getElementById('mobile-menu');const o=m.classList.toggle('hidden');this.setAttribute('aria-expanded',String(!o));">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<!-- Mobile Menu Panel -->
+<nav id="mobile-menu" class="hidden md:hidden border-t border-outline-variant bg-surface px-margin-mobile py-4 flex flex-col gap-4 font-body-md text-body-md uppercase tracking-wider" aria-label="Navigazione mobile">
+<a class="text-primary font-bold" href="index.html">Home</a>
+<a class="text-on-surface-variant" href="contatti.html">Contatti</a>
+<a class="text-on-surface-variant" href="faq.html">FAQ</a>
+<a class="text-on-surface-variant" href="aggiornamenti.html">Ultimi Aggiornamenti</a>
+<a class="bg-primary text-on-primary text-label-md px-6 py-2 rounded-none text-center" href="contatti.html">Richiedi Consulenza</a>
+</nav>
+</header>
+<main id="main">
+<!-- Hero Section -->
+<section class="relative w-full h-[80vh] min-h-[600px] flex items-center justify-center">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<div class="bg-cover bg-center w-full h-full" style="background-image: url('assets/hero.jpg')"></div>
+<!-- Dark Overlay for text legibility -->
+<div class="absolute inset-0 bg-primary/60"></div>
+</div>
+<!-- Hero Content -->
+<div class="relative z-10 text-center max-w-3xl px-margin-mobile md:px-margin-desktop text-on-primary">
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg mb-6">Prestigio, Precisione e Protezione</h1>
+<p class="font-body-lg text-body-lg mb-10 text-primary-fixed-dim">Eccellenza legale dedicata alla tutela dei vostri interessi aziendali e personali con rigore e competenza storica.</p>
+<a class="inline-block bg-surface-container-lowest text-primary font-label-md text-label-md px-8 py-3 rounded-none ambient-shadow hover:bg-surface transition-colors" href="#aree">Scopri i Servizi</a>
+</div>
+</section>
+<!-- Aree di Competenza Section -->
+<section id="aree" class="py-24 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop scroll-mt-24">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Aree di Competenza</h2>
+<div class="w-16 h-1 bg-secondary mx-auto mb-4"></div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">Assistenza legale strategica e consulenza specializzata per navigare con sicurezza scenari giuridici complessi.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter max-w-4xl mx-auto">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant p-8 rounded-none ambient-shadow group hover:border-primary transition-colors">
+<div class="text-secondary mb-6">
+<span class="material-symbols-outlined text-[40px]">balance</span>
+</div>
+<h3 class="font-headline-md text-title-lg text-primary mb-4 font-headline-md">Diritto Civile</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Contratti, responsabilità civile e medica, recupero crediti, tutela del patrimonio, diritto di famiglia, separazioni e divorzi. Assistenza e rappresentanza giudiziale e stragiudiziale in ogni fase.</p>
+<a class="text-secondary font-label-md text-label-md uppercase tracking-wider group-hover:underline" href="diritto-civile.html">Approfondisci</a>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant p-8 rounded-none ambient-shadow group hover:border-primary transition-colors">
+<div class="text-secondary mb-6">
+<span class="material-symbols-outlined text-[40px]">work</span>
+</div>
+<h3 class="font-headline-md text-title-lg text-primary mb-4 font-headline-md">Diritto del Lavoro</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Tutela di lavoratori e aziende: contenzioso, licenziamenti, contrattualistica e consulenza continuativa nei rapporti di lavoro.</p>
+<a class="text-secondary font-label-md text-label-md uppercase tracking-wider group-hover:underline" href="diritto-del-lavoro.html">Approfondisci</a>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant p-8 rounded-none ambient-shadow group hover:border-primary transition-colors">
+<div class="text-secondary mb-6">
+<span class="material-symbols-outlined text-[40px]">gavel</span>
+</div>
+<h3 class="font-headline-md text-title-lg text-primary mb-4 font-headline-md">Diritto Penale</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Difesa e assistenza in ogni fase del procedimento penale, dalle indagini preliminari al giudizio. Tutela dei diritti dell'indagato, dell'imputato e della persona offesa.</p>
+<a class="text-secondary font-label-md text-label-md uppercase tracking-wider group-hover:underline" href="diritto-penale.html">Approfondisci</a>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Shared Component -->
+<footer id="site-footer"></footer>
+<script src="assets/footer.js"></script>
+</body></html>

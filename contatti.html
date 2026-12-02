@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html class="light" lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contatti - Studio Legale Esempio</title>
+<meta name="description" content="Contatta lo Studio Legale Esempio a [Città]: modulo di contatto, telefono, email e sede. Richiedi una prima consulenza legale."/>
+<link rel="canonical" href="https://www.example.com/contatti.html"/>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
+<!-- Tailwind Setup -->
+<link rel="stylesheet" href="assets/tailwind.css"/>
+<!-- Typography & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+</head>
+<body class="bg-surface text-on-surface antialiased pt-[69px]">
+<a class="skip-link" href="#main">Salta al contenuto principale</a>
+<!-- TopNavBar (Shared Component) -->
+<nav class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant shadow-sm transition-all duration-300" id="global-nav">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-1.5">
+<!-- Brand -->
+<a class="flex items-center" href="index.html" aria-label="Studio Legale Esempio — home"><img class="h-14 w-auto" src="assets/logo-header.svg" alt="Studio Legale Esempio" width="2262" height="464"/></a>
+<!-- Navigation Links (Desktop) -->
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html">Home</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-primary font-bold border-b-2 border-primary pb-1" href="contatti.html">Contatti</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="faq.html">FAQ</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="aggiornamenti.html">Ultimi Aggiornamenti</a>
+</div>
+<!-- Trailing Action -->
+<div class="hidden md:block">
+<a class="inline-block bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded-none hover:bg-primary-container hover:text-on-primary-container transition-colors shadow-[0px_4px_20px_rgba(0,51,102,0.08)]" href="#form">Richiedi Consulenza</a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary" aria-label="Apri menu" aria-controls="mobile-menu" aria-expanded="false" onclick="const m=document.getElementById('mobile-menu');const o=m.classList.toggle('hidden');this.setAttribute('aria-expanded',String(!o));">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<!-- Mobile Menu Panel -->
+<div id="mobile-menu" class="hidden md:hidden border-t border-outline-variant bg-surface px-margin-mobile py-4 flex flex-col gap-4 font-body-md text-body-md uppercase tracking-wider">
+<a class="text-on-surface-variant" href="index.html">Home</a>
+<a class="text-primary font-bold" href="contatti.html">Contatti</a>
+<a class="text-on-surface-variant" href="faq.html">FAQ</a>
+<a class="text-on-surface-variant" href="aggiornamenti.html">Ultimi Aggiornamenti</a>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main id="main" class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-24">
+<!-- Hero Section -->
+<header class="mb-16 md:mb-24">
+<h1 class="font-headline-lg-mobile md:font-display-lg text-headline-lg-mobile md:text-display-lg text-primary mb-6">Contatti</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-3xl leading-relaxed">
+                Il nostro team di professionisti è a vostra disposizione per fornire consulenza legale qualificata e assistenza personalizzata. Vi invitiamo a compilare il modulo sottostante per richieste preliminari o a utilizzare i nostri recapiti diretti per fissare un incontro presso la nostra sede.
+            </p>
+</header>
+<!-- Content Grid Layout -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-gutter">
+<!-- Left Column: Contact Form -->
+<div class="lg:col-span-7">
+<div id="form" class="bg-surface-container-lowest border border-outline-variant p-8 md:p-12 relative overflow-hidden scroll-mt-24">
+<!-- Subtle decorative accent line -->
+<div class="absolute top-0 left-0 w-full h-1 bg-secondary"></div>
+<h2 class="font-headline-md text-headline-md text-primary mb-8">Inviaci un Messaggio</h2>
+<!-- Il form non ha ancora un backend (arriverà con il deploy su Vercel):
+     niente invii finti — al submit prepara un'email precompilata nel programma
+     di posta dell'utente, senza promettere alcun invio automatico. -->
+<form id="contact-form" class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Name -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-2 uppercase tracking-wider" for="name">Nome e Cognome <span class="text-secondary">*</span></label>
+<input class="w-full border border-outline-variant bg-transparent rounded-none px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="name" name="name" required="" type="text"/>
+</div>
+<!-- Email -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-2 uppercase tracking-wider" for="email">Indirizzo Email <span class="text-secondary">*</span></label>
+<input class="w-full border border-outline-variant bg-transparent rounded-none px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="email" name="email" required="" type="email"/>
+</div>
+</div>
+<!-- Subject -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-2 uppercase tracking-wider" for="subject">Oggetto <span class="text-secondary">*</span></label>
+<input class="w-full border border-outline-variant bg-transparent rounded-none px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors" id="subject" name="subject" required="" type="text"/>
+</div>
+<!-- Message -->
+<div>
+<label class="block font-label-sm text-label-sm text-on-surface mb-2 uppercase tracking-wider" for="message">Messaggio <span class="text-secondary">*</span></label>
+<textarea class="w-full border border-outline-variant bg-transparent rounded-none px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-colors resize-y" id="message" name="message" required="" rows="6"></textarea>
+</div>
+<!-- Privacy Consent -->
+<div class="flex items-start mt-4">
+<div class="flex items-center h-5">
+<input class="w-4 h-4 rounded-none border-outline-variant text-primary focus:ring-primary" id="privacy" name="privacy" required="" type="checkbox"/>
+</div>
+<div class="ml-3 text-sm">
+<label class="font-body-md text-body-md text-on-surface-variant text-sm" for="privacy">
+                                    Ho letto la <a class="text-primary underline hover:text-secondary transition-colors" href="privacy-policy.html">Privacy Policy</a> e acconsento al trattamento dei miei dati personali per rispondere alla mia richiesta.
+                                </label>
+</div>
+</div>
+<!-- Submit Button -->
+<div class="pt-4">
+<button class="bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded-none hover:bg-primary-container hover:text-on-primary-container transition-colors shadow-[0px_4px_20px_rgba(0,51,102,0.08)] flex items-center group" type="submit">
+                                Invia tramite Email
+                                <span class="material-symbols-outlined ml-2 text-on-primary group-hover:translate-x-1 transition-transform">mail</span>
+</button>
+<p class="font-body-md text-sm text-on-surface-variant mt-4">
+                                Il pulsante apre il tuo programma di posta con il messaggio già compilato, da inviare a
+                                <a class="text-primary underline hover:text-secondary transition-colors" href="mailto:info@example.com">info@example.com</a>.
+                                In alternativa puoi chiamare lo <a class="text-primary underline hover:text-secondary transition-colors" href="tel:+390000000000">000 0000000</a>.
+                            </p>
+<p id="form-fallback" class="hidden font-body-md text-sm text-primary mt-2">
+                                Se il programma di posta non si è aperto, scrivi direttamente a
+                                <a class="underline hover:text-secondary transition-colors" href="mailto:info@example.com">info@example.com</a>
+                                copiando il testo del messaggio.
+                            </p>
+</div>
+</form>
+</div>
+</div>
+<!-- Right Column: Info & Map Sidebar -->
+<div class="lg:col-span-5 flex flex-col h-full space-y-8">
+<!-- Contact Details Card -->
+<div class="bg-surface-container-low border border-surface-variant p-8 md:p-12 flex-grow">
+<h2 class="font-headline-md text-headline-md text-primary mb-8">Sede Principale</h2>
+<ul class="space-y-8">
+<!-- Address -->
+<li class="flex items-start">
+<div class="bg-surface border border-outline-variant p-2 mr-4 mt-1">
+<span class="material-symbols-outlined text-secondary block text-xl" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface uppercase tracking-wider mb-2">Indirizzo</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                                    Via Esempio, 1<br/>
+                                    00000 [Città] (XX)<br/>
+                                    Italia
+                                </p>
+</div>
+</li>
+<!-- Phone -->
+<li class="flex items-start">
+<div class="bg-surface border border-outline-variant p-2 mr-4 mt-1">
+<span class="material-symbols-outlined text-secondary block text-xl" style="font-variation-settings: 'FILL' 1;">call</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface uppercase tracking-wider mb-2">Telefono</h3>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+<a class="text-primary hover:text-secondary underline transition-colors" href="tel:+390000000000">+39 000 0000000</a><br/>
+<span class="text-sm opacity-80">Lun - Ven, 09:30 - 20:30</span>
+</p>
+</div>
+</li>
+<!-- Email -->
+<li class="flex items-start">
+<div class="bg-surface border border-outline-variant p-2 mr-4 mt-1">
+<span class="material-symbols-outlined text-secondary block text-xl" style="font-variation-settings: 'FILL' 1;">mail</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface uppercase tracking-wider mb-2">Email</h3>
+<a class="font-body-md text-body-md text-primary hover:text-secondary underline transition-colors leading-relaxed" href="mailto:info@example.com">
+                                    info@example.com
+                                </a>
+</div>
+</li>
+</ul>
+</div>
+<!-- Mappa: inserisci qui il tuo embed (ricordati del consenso cookie) -->
+<div class="h-64 md:h-80 w-full flex items-center justify-center border border-surface-variant bg-surface-container-highest"><p class="font-body-md text-body-md text-on-surface-variant">Spazio per la mappa della sede</p></div>
+</div>
+</div>
+</main>
+<!-- Footer (Shared Component) -->
+<footer id="site-footer"></footer>
+<script src="assets/footer.js"></script>
+<!-- Form senza backend: al submit prepara un'email nel client di posta dell'utente -->
+<script>
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const v = id => document.getElementById(id).value.trim();
+            const subject = 'Richiesta dal sito — ' + v('subject');
+            const body = 'Nome e cognome: ' + v('name') + '\nEmail: ' + v('email') + '\n\n' + v('message');
+            window.location.href = 'mailto:info@example.com?subject=' +
+                encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+            document.getElementById('form-fallback').classList.remove('hidden');
+        });
+    </script>
+<!-- Simple interaction script for header shadow on scroll -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const nav = document.getElementById('global-nav');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 10) {
+                    nav.classList.add('shadow-md');
+                    nav.classList.remove('shadow-sm');
+                } else {
+                    nav.classList.remove('shadow-md');
+                    nav.classList.add('shadow-sm');
+                }
+            });
+        });
+    </script>
+</body></html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html class="light" lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chi Siamo - Studio Legale Esempio</title>
+<meta name="description" content="Lo Studio Legale Esempio di [Città]: chi siamo, come lavoriamo e i valori che guidano l'assistenza in diritto civile, del lavoro e penale."/>
+<link rel="canonical" href="https://www.example.com/chi-siamo.html"/>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
+<!-- Tailwind Setup -->
+<link rel="stylesheet" href="assets/tailwind.css"/>
+<!-- Typography & Icons -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+</head>
+<body class="bg-surface text-on-surface antialiased pt-[69px]">
+<a class="skip-link" href="#main">Salta al contenuto principale</a>
+<!-- TopNavBar (Shared Component) -->
+<nav class="fixed top-0 w-full z-50 bg-surface border-b border-outline-variant shadow-sm transition-all duration-300" id="global-nav">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-1.5">
+<!-- Brand -->
+<a class="flex items-center" href="index.html" aria-label="Studio Legale Esempio — home"><img class="h-14 w-auto" src="assets/logo-header.svg" alt="Studio Legale Esempio" width="2262" height="464"/></a>
+<!-- Navigation Links (Desktop) -->
+<div class="hidden md:flex items-center space-x-8">
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html">Home</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="contatti.html">Contatti</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="faq.html">FAQ</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="aggiornamenti.html">Ultimi Aggiornamenti</a>
+</div>
+<!-- Trailing Action -->
+<div class="hidden md:block">
+<a class="inline-block bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded-none hover:bg-primary-container hover:text-on-primary-container transition-colors shadow-[0px_4px_20px_rgba(0,51,102,0.08)]" href="contatti.html#form">Richiedi Consulenza</a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary" aria-label="Apri menu" aria-controls="mobile-menu" aria-expanded="false" onclick="const m=document.getElementById('mobile-menu');const o=m.classList.toggle('hidden');this.setAttribute('aria-expanded',String(!o));">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<!-- Mobile Menu Panel -->
+<div id="mobile-menu" class="hidden md:hidden border-t border-outline-variant bg-surface px-margin-mobile py-4 flex flex-col gap-4 font-body-md text-body-md uppercase tracking-wider">
+<a class="text-on-surface-variant" href="index.html">Home</a>
+<a class="text-on-surface-variant" href="contatti.html">Contatti</a>
+<a class="text-on-surface-variant" href="faq.html">FAQ</a>
+<a class="text-on-surface-variant" href="aggiornamenti.html">Ultimi Aggiornamenti</a>
+</div>
+</nav>
+<!-- Main Content -->
+<main id="main">
+<!-- Hero Section -->
+<section class="w-full bg-surface-container-low py-16 md:py-24 border-b border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="max-w-3xl">
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-primary mb-6">Chi Siamo</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                    Lo Studio Legale Esempio ha sede a [Città], in Via Esempio, e assiste privati e aziende in materia di diritto civile, diritto del lavoro e diritto penale. Tre principi guidano il nostro lavoro: prestigio, precisione e protezione degli interessi di chi si affida a noi.
+                </p>
+</div>
+</div>
+</section>
+<!-- Valori -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-16 md:py-24">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Come lavoriamo</h2>
+<div class="w-16 h-1 bg-secondary mb-12"></div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<div class="bg-surface-container-lowest border border-outline-variant p-8 rounded-none ambient-shadow">
+<span class="material-symbols-outlined text-secondary text-[40px] mb-4 block">lock</span>
+<h3 class="font-headline-md text-title-lg text-primary mb-3">Riservatezza</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Il segreto professionale copre ogni informazione fin dal primo contatto. Le questioni legali toccano aspetti personali e delicati: trattarle con discrezione è per noi un dovere prima ancora che una regola deontologica.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant p-8 rounded-none ambient-shadow">
+<span class="material-symbols-outlined text-secondary text-[40px] mb-4 block">chat</span>
+<h3 class="font-headline-md text-title-lg text-primary mb-3">Chiarezza</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Spieghiamo la situazione, le alternative e i costi in un linguaggio comprensibile, con preventivi scritti e trasparenti. Il cliente deve poter decidere sapendo esattamente cosa aspettarsi, senza promesse irrealistiche.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant p-8 rounded-none ambient-shadow">
+<span class="material-symbols-outlined text-secondary text-[40px] mb-4 block">handshake</span>
+<h3 class="font-headline-md text-title-lg text-primary mb-3">Concretezza</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Cerchiamo la soluzione più efficiente per il caso concreto: quando possibile privilegiamo accordi, mediazione e negoziazione assistita; quando serve, difendiamo le ragioni del cliente in giudizio con determinazione.</p>
+</div>
+</div>
+</section>
+<!-- Aree -->
+<section class="w-full bg-surface-container-low border-y border-outline-variant py-16 md:py-24">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">Di cosa ci occupiamo</h2>
+<div class="w-16 h-1 bg-secondary mb-8"></div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl mb-8">L'attività dello studio si concentra su tre aree, descritte in dettaglio nelle pagine dedicate:</p>
+<div class="flex flex-col md:flex-row gap-gutter">
+<a class="flex-1 bg-surface-container-lowest border border-outline-variant p-6 rounded-none hover:border-primary transition-colors group" href="diritto-civile.html">
+<h3 class="font-headline-md text-title-lg text-primary mb-2">Diritto Civile</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Contratti, responsabilità, famiglia, successioni, recupero crediti.</p>
+<span class="text-secondary font-label-md text-label-md uppercase tracking-wider group-hover:underline">Approfondisci</span>
+</a>
+<a class="flex-1 bg-surface-container-lowest border border-outline-variant p-6 rounded-none hover:border-primary transition-colors group" href="diritto-del-lavoro.html">
+<h3 class="font-headline-md text-title-lg text-primary mb-2">Diritto del Lavoro</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Licenziamenti, contenzioso, contrattualistica, consulenza alle aziende.</p>
+<span class="text-secondary font-label-md text-label-md uppercase tracking-wider group-hover:underline">Approfondisci</span>
+</a>
+<a class="flex-1 bg-surface-container-lowest border border-outline-variant p-6 rounded-none hover:border-primary transition-colors group" href="diritto-penale.html">
+<h3 class="font-headline-md text-title-lg text-primary mb-2">Diritto Penale</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Difesa in ogni fase del procedimento, tutela della persona offesa.</p>
+<span class="text-secondary font-label-md text-label-md uppercase tracking-wider group-hover:underline">Approfondisci</span>
+</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-3xl mt-8">Chi lavora nello studio è presentato nella pagina <a class="text-primary underline hover:text-secondary transition-colors" href="professionisti.html">I Professionisti</a>.</p>
+</div>
+</section>
+<!-- CTA -->
+<section class="w-full py-16 text-center px-margin-mobile">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Parliamone di persona</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto mb-8">Ricevi su appuntamento presso la sede di [Città] o in videoconferenza, dal lunedì al venerdì.</p>
+<a class="inline-block bg-primary text-on-primary font-label-md text-label-md px-8 py-4 rounded-none hover:bg-primary-container transition-colors" href="contatti.html">Richiedi consulenza</a>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer id="site-footer"></footer>
+<script src="assets/footer.js"></script>
+<!-- Simple interaction script for header shadow on scroll -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const nav = document.getElementById('global-nav');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 10) {
+                    nav.classList.add('shadow-md');
+                    nav.classList.remove('shadow-sm');
+                } else {
+                    nav.classList.remove('shadow-md');
+                    nav.classList.add('shadow-sm');
+                }
+            });
+        });
+    </script>
+</body></html>

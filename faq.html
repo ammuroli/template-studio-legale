@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html class="light" lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>FAQ - Studio Legale Esempio</title>
+<meta name="description" content="Domande frequenti sullo Studio Legale Esempio, [Città]: primo incontro, costi, aree di attivita, tempi e riservatezza."/>
+<link rel="canonical" href="https://www.example.com/faq.html"/>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
+<link rel="stylesheet" href="assets/tailwind.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Dati strutturati FAQPage: replica testuale delle 5 FAQ visibili in pagina.
+     Da tenere sincronizzato con l'accordion: se cambiano le FAQ, cambia anche questo. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Come si svolge il primo incontro di consulenza?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Il primo incontro, che può avvenire in studio o tramite videoconferenza, ha l'obiettivo di inquadrare la problematica giuridica. Analizzeremo insieme la documentazione disponibile, definiremo gli obiettivi raggiungibili e vi forniremo una prima valutazione chiara sui passi successivi da intraprendere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quali sono i costi per un mandato legale?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Al termine del primo incontro, redigiamo un preventivo scritto dettagliato e trasparente, in conformità con i parametri forensi vigenti. Il costo varia in base alla complessità della pratica, al valore della controversia e alle tempistiche stimate. Privilegiamo la chiarezza totale sin dall'inizio."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "In quali aree del diritto operate principalmente?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lo Studio Legale Esempio, con sede a [Città], opera in Diritto Civile (contratti, responsabilità, famiglia, successioni, recupero crediti, tutela del patrimonio), Diritto del Lavoro e Diritto Penale, assistendo sia privati sia aziende in questi settori."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quanto tempo richiede mediamente una causa civile?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "I tempi della giustizia civile in Italia possono variare notevolmente a seconda del Foro di competenza e del grado di giudizio. Tuttavia, il nostro approccio primario è sempre quello di esplorare soluzioni di Alternative Dispute Resolution (come la mediazione o la negoziazione assistita) per abbattere i tempi e i costi per il cliente."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Garantite la riservatezza sulle informazioni condivise?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Assolutamente sì. Il segreto professionale è un pilastro deontologico inviolabile per il nostro studio. Ogni informazione, documento o comunicazione scambiata, fin dal primo contatto, è coperta dalla massima riservatezza e trattata in conformità con le più rigide normative sulla privacy."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body class="bg-background text-on-background antialiased min-h-screen flex flex-col pt-[69px]">
+<a class="skip-link" href="#main">Salta al contenuto principale</a>
+<!-- TopNavBar -->
+<header class="bg-surface border-b border-outline-variant shadow-sm fixed top-0 w-full z-50">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-1.5">
+<a class="flex items-center" href="index.html" aria-label="Studio Legale Esempio — home"><img class="h-14 w-auto" src="assets/logo-header.svg" alt="Studio Legale Esempio" width="2262" height="464"/></a>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center space-x-gutter">
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html">Home</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="contatti.html">Contatti</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-primary font-bold border-b-2 border-primary pb-1 hover:text-primary transition-colors duration-200" href="faq.html">FAQ</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="aggiornamenti.html">Ultimi Aggiornamenti</a>
+</nav>
+<a class="hidden md:inline-block bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded hover:opacity-90 transition-opacity" href="contatti.html">
+                Richiedi Consulenza
+            </a>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface-variant" aria-label="Apri menu" aria-controls="mobile-menu" aria-expanded="false" onclick="const m=document.getElementById('mobile-menu');const o=m.classList.toggle('hidden');this.setAttribute('aria-expanded',String(!o));">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<!-- Mobile Menu Panel -->
+<div id="mobile-menu" class="hidden md:hidden border-t border-outline-variant bg-surface px-margin-mobile py-4 flex flex-col gap-4 font-body-md text-body-md uppercase tracking-wider">
+<a class="text-on-surface-variant" href="index.html">Home</a>
+<a class="text-on-surface-variant" href="contatti.html">Contatti</a>
+<a class="text-primary font-bold" href="faq.html">FAQ</a>
+<a class="text-on-surface-variant" href="aggiornamenti.html">Ultimi Aggiornamenti</a>
+</div>
+</header>
+<!-- Main Content -->
+<main id="main" class="flex-grow flex flex-col">
+<!-- Hero Section -->
+<section class="w-full bg-surface-container-low py-16 md:py-24 border-b border-outline-variant">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop text-center">
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-primary mb-6">Domande Frequenti</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                    Risposte chiare e dirette ai dubbi più comuni riguardanti le nostre consulenze legali, i costi e le procedure dello studio.
+                </p>
+</div>
+</section>
+<!-- FAQ Layout -->
+<section class="flex-grow w-full py-16 md:py-24 bg-background">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Sidebar Context (Desktop) -->
+<div class="hidden md:block col-span-4 pr-8">
+<div class="sticky top-32">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Hai altre domande?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                            Se non trovi la risposta che cerchi, il nostro team è a disposizione per un consulto preliminare.
+                        </p>
+<a class="block text-center w-full bg-transparent border border-primary text-primary font-label-md text-label-md px-6 py-3 rounded hover:bg-surface-container transition-colors" href="contatti.html">
+                            Contattaci Ora
+                        </a>
+</div>
+</div>
+<!-- Accordion List -->
+<div class="col-span-1 md:col-span-8">
+<!-- Accordion Item 1 -->
+<div class="accordion-item border-b border-outline-variant mb-4">
+<button class="w-full text-left py-4 flex justify-between items-center group" onclick="this.parentElement.classList.toggle('active')">
+<span class="font-title-lg text-title-lg text-primary group-hover:text-surface-tint transition-colors">Come si svolge il primo incontro di consulenza?</span>
+<span class="material-symbols-outlined text-outline expand-icon">expand_more</span>
+</button>
+<div class="accordion-content font-body-md text-body-md text-on-surface-variant">
+                            Il primo incontro, che può avvenire in studio o tramite videoconferenza, ha l'obiettivo di inquadrare la problematica giuridica. Analizzeremo insieme la documentazione disponibile, definiremo gli obiettivi raggiungibili e vi forniremo una prima valutazione chiara sui passi successivi da intraprendere.
+                        </div>
+</div>
+<!-- Accordion Item 2 -->
+<div class="accordion-item border-b border-outline-variant mb-4">
+<button class="w-full text-left py-4 flex justify-between items-center group" onclick="this.parentElement.classList.toggle('active')">
+<span class="font-title-lg text-title-lg text-primary group-hover:text-surface-tint transition-colors">Quali sono i costi per un mandato legale?</span>
+<span class="material-symbols-outlined text-outline expand-icon">expand_more</span>
+</button>
+<div class="accordion-content font-body-md text-body-md text-on-surface-variant">
+                            Al termine del primo incontro, redigiamo un preventivo scritto dettagliato e trasparente, in conformità con i parametri forensi vigenti. Il costo varia in base alla complessità della pratica, al valore della controversia e alle tempistiche stimate. Privilegiamo la chiarezza totale sin dall'inizio.
+                        </div>
+</div>
+<!-- Accordion Item 3 -->
+<div class="accordion-item border-b border-outline-variant mb-4">
+<button class="w-full text-left py-4 flex justify-between items-center group" onclick="this.parentElement.classList.toggle('active')">
+<span class="font-title-lg text-title-lg text-primary group-hover:text-surface-tint transition-colors">In quali aree del diritto operate principalmente?</span>
+<span class="material-symbols-outlined text-outline expand-icon">expand_more</span>
+</button>
+<div class="accordion-content font-body-md text-body-md text-on-surface-variant">
+                            Lo Studio Legale Esempio, con sede a [Città], opera in Diritto Civile (contratti, responsabilità, famiglia, successioni, recupero crediti, tutela del patrimonio), Diritto del Lavoro e Diritto Penale, assistendo sia privati sia aziende in questi settori.
+                        </div>
+</div>
+<!-- Accordion Item 4 -->
+<div class="accordion-item border-b border-outline-variant mb-4">
+<button class="w-full text-left py-4 flex justify-between items-center group" onclick="this.parentElement.classList.toggle('active')">
+<span class="font-title-lg text-title-lg text-primary group-hover:text-surface-tint transition-colors">Quanto tempo richiede mediamente una causa civile?</span>
+<span class="material-symbols-outlined text-outline expand-icon">expand_more</span>
+</button>
+<div class="accordion-content font-body-md text-body-md text-on-surface-variant">
+                            I tempi della giustizia civile in Italia possono variare notevolmente a seconda del Foro di competenza e del grado di giudizio. Tuttavia, il nostro approccio primario è sempre quello di esplorare soluzioni di Alternative Dispute Resolution (come la mediazione o la negoziazione assistita) per abbattere i tempi e i costi per il cliente.
+                        </div>
+</div>
+<!-- Accordion Item 5 -->
+<div class="accordion-item border-b border-outline-variant mb-4">
+<button class="w-full text-left py-4 flex justify-between items-center group" onclick="this.parentElement.classList.toggle('active')">
+<span class="font-title-lg text-title-lg text-primary group-hover:text-surface-tint transition-colors">Garantite la riservatezza sulle informazioni condivise?</span>
+<span class="material-symbols-outlined text-outline expand-icon">expand_more</span>
+</button>
+<div class="accordion-content font-body-md text-body-md text-on-surface-variant">
+                            Assolutamente sì. Il segreto professionale è un pilastro deontologico inviolabile per il nostro studio. Ogni informazione, documento o comunicazione scambiata, fin dal primo contatto, è coperta dalla massima riservatezza e trattata in conformità con le più rigide normative sulla privacy.
+                        </div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact CTA Mobile Only -->
+<section class="md:hidden w-full bg-surface-container-low py-12 border-t border-outline-variant text-center px-margin-mobile">
+<h2 class="font-headline-md text-headline-md text-primary mb-4">Hai altre domande?</h2>
+<a class="block w-full max-w-sm mx-auto bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded hover:opacity-90 transition-opacity" href="contatti.html">
+                 Contattaci Ora
+             </a>
+</section>
+</main>
+<!-- Footer -->
+<footer id="site-footer"></footer>
+<script src="assets/footer.js"></script>
+</body></html>

@@ -1,0 +1,75 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- Stili custom (nei layer giusti, così le utility mantengono priorità) --- */
+
+@layer base {
+  body { font-family: 'Inter', sans-serif; }
+  h1, h2, h3, h4, h5, h6 { font-family: 'Playfair Display', serif; }
+
+  /* Icone Material Symbols */
+  .material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@layer components {
+  /* Skip-link per l'accessibilità: invisibile finché non riceve il focus da tastiera */
+  .skip-link {
+    position: absolute;
+    left: -9999px;
+    top: 0;
+    z-index: 100;
+    background: #001e40; /* primary */
+    color: #ffffff;
+    padding: 0.75rem 1.25rem;
+    font-family: 'Inter', sans-serif;
+    text-decoration: underline;
+  }
+  .skip-link:focus { left: 0; }
+
+  /* Titoli con classi utility di famiglia */
+  .font-headline-md, .font-headline-lg, .font-display-lg { font-family: 'Playfair Display', serif; }
+
+  /* Ombra "ambient" */
+  .ambient-shadow,
+  .shadow-ambient { box-shadow: 0px 4px 20px rgba(0, 51, 102, 0.08); }
+
+  /* Accordion (pagina FAQ) */
+  .accordion-content {
+    transition: max-height 0.3s ease-in-out, opacity 0.3s ease-in-out, padding 0.3s ease-in-out;
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  .accordion-item.active .accordion-content {
+    max-height: 500px;
+    opacity: 1;
+    padding-top: 1rem;
+    padding-bottom: 1.5rem;
+  }
+  .accordion-item.active .material-symbols-outlined.expand-icon { transform: rotate(180deg); }
+  .expand-icon { transition: transform 0.3s ease; }
+
+  /* Ghost link (pagina Ultimi Aggiornamenti) */
+  .ghost-link:hover {
+    text-decoration: underline;
+    text-decoration-color: #775a19; /* secondary */
+    text-underline-offset: 4px;
+  }
+}

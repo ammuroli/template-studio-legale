@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html class="light" lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ultimi Aggiornamenti - Studio Legale Esempio</title>
+<meta name="description" content="Ultimi aggiornamenti dello Studio Legale Esempio: approfondimenti legali, novita normative e notizie dallo studio."/>
+<link rel="canonical" href="https://www.example.com/aggiornamenti.html"/>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"/>
+<!-- Google Fonts: Inter and Playfair Display -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<link rel="stylesheet" href="assets/tailwind.css"/>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-primary-fixed-dim selection:text-primary">
+<a class="skip-link" href="#main">Salta al contenuto principale</a>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface dark:bg-surface-container border-b border-outline-variant shadow-sm transition-all duration-300">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop py-1.5">
+<!-- Brand Logo -->
+<a class="flex items-center" href="index.html" aria-label="Studio Legale Esempio — home"><img class="h-14 w-auto" src="assets/logo-header.svg" alt="Studio Legale Esempio" width="2262" height="464"/></a>
+<!-- Navigation Links (Desktop) -->
+<div class="hidden md:flex space-x-8 items-center">
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="index.html">Home</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="contatti.html">Contatti</a>
+<a class="font-body-md text-body-md uppercase tracking-wider text-on-surface-variant hover:text-primary transition-colors duration-200" href="faq.html">FAQ</a>
+<!-- Active Nav Item -->
+<a class="font-body-md text-body-md uppercase tracking-wider text-primary font-bold border-b-2 border-primary pb-1 opacity-80 transition-all" href="aggiornamenti.html">Ultimi Aggiornamenti</a>
+</div>
+<!-- Trailing Action -->
+<a class="hidden md:inline-flex items-center justify-center bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded-none shadow-ambient hover:bg-opacity-90 transition-all" href="contatti.html">
+                Richiedi Consulenza
+            </a>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-primary" aria-label="Apri menu" aria-controls="mobile-menu" aria-expanded="false" onclick="const m=document.getElementById('mobile-menu');const o=m.classList.toggle('hidden');this.setAttribute('aria-expanded',String(!o));">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<!-- Mobile Menu Panel -->
+<div id="mobile-menu" class="hidden md:hidden border-t border-outline-variant bg-surface px-margin-mobile py-4 flex flex-col gap-4 font-body-md text-body-md uppercase tracking-wider">
+<a class="text-on-surface-variant" href="index.html">Home</a>
+<a class="text-on-surface-variant" href="contatti.html">Contatti</a>
+<a class="text-on-surface-variant" href="faq.html">FAQ</a>
+<a class="text-primary font-bold" href="aggiornamenti.html">Ultimi Aggiornamenti</a>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main id="main" class="pt-[120px] pb-24">
+<!-- Header Section -->
+<header class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mb-16">
+<div class="max-w-3xl">
+<h1 class="font-display-lg text-headline-lg-mobile md:text-display-lg text-primary mb-6">Ultimi Aggiornamenti</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    Approfondimenti legali, novità normative e notizie dallo Studio. Un archivio curato per offrire chiarezza e prospettiva nel panorama giuridico in continua evoluzione.
+                </p>
+</div>
+</header>
+<!-- Updates Grid: sezione in preparazione — nessun articolo di esempio,
+     solo le rubriche previste, senza date né link finti, in attesa dei contenuti reali. -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Featured: avviso sezione in preparazione -->
+<article class="md:col-span-8 bg-surface-container-lowest border border-outline-variant rounded-none flex flex-col overflow-hidden">
+<div class="bg-cover bg-center w-full h-[400px] border-b border-outline-variant" style="background-image: url('assets/news-featured.jpg')"></div>
+<div class="p-8 md:p-12 flex flex-col flex-grow justify-between bg-surface-container-lowest z-10">
+<div>
+<span class="font-label-sm text-label-sm uppercase text-secondary mb-4 block tracking-widest">Sezione in preparazione</span>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6 leading-tight">
+                                I primi approfondimenti dello Studio sono in preparazione
+                            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                                Questa sezione ospiterà approfondimenti su novità normative, giurisprudenza e notizie dallo Studio, nelle materie di cui ci occupiamo: diritto civile, diritto del lavoro e diritto penale. I contenuti saranno pubblicati progressivamente.
+                            </p>
+</div>
+<a class="inline-flex items-center font-label-md text-label-md text-secondary uppercase ghost-link self-start" href="contatti.html">
+                            Nel frattempo, contattaci <span class="material-symbols-outlined ml-2 text-[16px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Rubriche previste -->
+<article class="md:col-span-4 bg-surface-container-lowest border border-outline-variant rounded-none flex flex-col">
+<div class="p-8 flex flex-col flex-grow">
+<span class="font-label-sm text-label-sm uppercase text-secondary mb-4 block tracking-widest">Rubrica in arrivo</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-4 leading-snug">
+                                Novità normative
+                            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                Le modifiche legislative più rilevanti per privati e aziende, spiegate in modo chiaro e con indicazioni pratiche.
+                            </p>
+</div>
+</article>
+<article class="md:col-span-4 bg-surface-container-lowest border border-outline-variant rounded-none flex flex-col mt-8 md:mt-0">
+<div class="p-8 flex flex-col flex-grow">
+<span class="font-label-sm text-label-sm uppercase text-secondary mb-4 block tracking-widest">Rubrica in arrivo</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-4 leading-snug">
+                                Giurisprudenza
+                            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                Sintesi delle pronunce più significative nelle materie seguite dallo Studio e delle loro ricadute concrete.
+                            </p>
+</div>
+</article>
+<article class="md:col-span-4 bg-surface-container-lowest border border-outline-variant rounded-none flex flex-col mt-8 md:mt-0">
+<div class="p-8 flex flex-col flex-grow">
+<span class="font-label-sm text-label-sm uppercase text-secondary mb-4 block tracking-widest">Rubrica in arrivo</span>
+<h3 class="font-headline-md text-headline-md text-primary mb-4 leading-snug">
+                                Notizie dallo Studio
+                            </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                                Comunicazioni e aggiornamenti sull'attività e sull'organizzazione dello Studio.
+                            </p>
+</div>
+</article>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer id="site-footer"></footer>
+<script src="assets/footer.js"></script>
+</body></html>

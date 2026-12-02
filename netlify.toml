@@ -1,0 +1,22 @@
+# Configurazione Netlify — sito statico di esempio.
+# Nessuna build lato Netlify: la CSS Tailwind è già compilata in assets/tailwind.css.
+
+[build]
+  publish = "."
+  command = ""
+
+# Cache lunga per le immagini (non cambiano)
+[[headers]]
+  for = "/assets/*.jpg"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+# Header di sicurezza di base su tutte le pagine.
+# X-Robots-Tag noindex: è un template dimostrativo, non va indicizzato.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Robots-Tag = "noindex, nofollow"
